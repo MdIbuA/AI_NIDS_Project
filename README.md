@@ -46,5 +46,5 @@ SECURE NET GUARD is a state-of-the-art Network Intrusion Detection System (NIDS)
 -   **Data Processing**: Pandas, Numpy
 
 ## 👨‍💻 Developer Team
-Engineered for the AI-Based Network Intrusion Detection System Milestone.
-**Version**: 2.4.0-Stable | **Build**: 2024.12
+    
+-    **Mohamed Ibrahim**
