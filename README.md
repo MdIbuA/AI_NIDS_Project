@@ -1,4 +1,4 @@
-# 🛡️ SECURE NET GUARD (Enterprise Edition)
+# 🛡️ SECURE NET GUARD 
 
 **Next-Gen AI-Powered Network Intrusion Detection System**
 
